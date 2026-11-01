@@ -2,9 +2,6 @@ version = 1
 revision = 3
 requires-python = "==3.12.*"
 
-[manifest]
-constraints = [{ name = "odoo-addon-web-responsive", specifier = "==18.0.1.0.5" }]
-
 [[package]]
 name = "altcha"
 version = "2.1.0"
@@ -936,7 +933,7 @@ requires-dist = [
     { name = "lxml-html-clean" },
     { name = "markupsafe", specifier = "==2.1.5" },
     { name = "num2words", specifier = "==0.5.13" },
-    { name = "odoo", git = "https://github.com/Therp/OCB.git?rev=refs%2Fpull%2F2%2Fhead" },
+    { name = "odoo", git = "https://github.com/OCA/OCB.git?rev=18.0" },
     { name = "odoo-addon-account-banking-pain-base", specifier = "==18.0.*" },
     { name = "odoo-addon-account-banking-sepa-credit-transfer", specifier = "==18.0.*" },
     { name = "odoo-addon-account-credit-control", specifier = "==18.0.*" },
@@ -1064,7 +1061,7 @@ dev = [
 [[package]]
 name = "odoo"
 version = "18.0"
-source = { git = "https://github.com/Therp/OCB.git?rev=refs%2Fpull%2F2%2Fhead#a709d930ca83735db81025175e378530e9549116" }
+source = { git = "https://github.com/OCA/OCB.git?rev=18.0#d6f8517d7dcbdbc34874bcf89f76b457508376c1" }
 dependencies = [
     { name = "asn1crypto" },
     { name = "babel" },
@@ -2150,13 +2147,13 @@ wheels = [
 
 [[package]]
 name = "odoo-addon-web-responsive"
-version = "18.0.1.0.5"
+version = "18.0.1.0.11.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "odoo" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/eb/4b/6b041488a22ab5a6e9e8264e5da94807a3bbc1bbbeaea8b1634434087265/odoo_addon_web_responsive-18.0.1.0.5-py3-none-any.whl", hash = "sha256:276c012078ee5d4d5fdb5f71f8e9eae81ff246e7039d3db606ef01b55b62ebff", size = 8247878, upload-time = "2026-04-17T07:04:02.911Z" },
+    { url = "https://files.pythonhosted.org/packages/84/a3/96c9dd43c7d7e4a20fce45143b999449a813ded9e2a5815ffc2bc7fe45d9/odoo_addon_web_responsive-18.0.1.0.11.3-py3-none-any.whl", hash = "sha256:46bdf6af6fbdfd6096040c9901c64e370b969ba4fae54f031dde42e1563daf30", size = 8252507, upload-time = "2026-11-25T04:34:03.418Z" },
 ]
 
 [[package]]
