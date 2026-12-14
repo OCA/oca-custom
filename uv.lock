@@ -792,6 +792,7 @@ dependencies = [
     { name = "odoo-addon-account-banking-pain-base" },
     { name = "odoo-addon-account-banking-sepa-credit-transfer" },
     { name = "odoo-addon-account-credit-control" },
+    { name = "odoo-addon-account-cutoff-start-end-dates" },
     { name = "odoo-addon-account-financial-report" },
     { name = "odoo-addon-account-invoice-overdue-reminder" },
     { name = "odoo-addon-account-invoice-start-end-dates" },
@@ -939,6 +940,7 @@ requires-dist = [
     { name = "odoo-addon-account-banking-pain-base", git = "https://github.com/Therp/bank-payment?subdirectory=account_banking_pain_base&branch=18.0-mig-account_banking_pain_base_sepa_hybrid_extended_for_09" },
     { name = "odoo-addon-account-banking-sepa-credit-transfer", git = "https://github.com/Therp/bank-payment?subdirectory=account_banking_sepa_credit_transfer&branch=18.0-mig-account_banking_pain_base_sepa_hybrid_extended_for_09" },
     { name = "odoo-addon-account-credit-control", specifier = "==18.0.*" },
+    { name = "odoo-addon-account-cutoff-start-end-dates", specifier = "==18.0.*" },
     { name = "odoo-addon-account-financial-report", specifier = "==18.0.*" },
     { name = "odoo-addon-account-invoice-overdue-reminder", specifier = "==18.0.*" },
     { name = "odoo-addon-account-invoice-start-end-dates", specifier = "==18.0.*" },
@@ -1136,6 +1138,30 @@ dependencies = [
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/af/b9/42418c02bb742c48ca37898eb365a1ab4e446b6e4d205945f0658b5464f5/odoo_addon_account_credit_control-18.0.2.0.2.6-py3-none-any.whl", hash = "sha256:ba0ca6f938c92fe6c73932d86ef2f7c73fff0a608f0f0c50d30a81f259845e81", size = 742537, upload-time = "2026-06-27T02:51:49.761Z" },
+]
+
+[[package]]
+name = "odoo-addon-account-cutoff-base"
+version = "18.0.1.0.1.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "odoo" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/75/07/6b4c37fa69e30434720c841a438f7f715619079714ff07eb9f5390889bde/odoo_addon_account_cutoff_base-18.0.1.0.1.9-py3-none-any.whl", hash = "sha256:2de3df8c0f78f046cb4f6525459cd78db4231ebc35c21e5831ee7ef923295e73", size = 311138, upload-time = "2026-11-26T02:33:00.767Z" },
+]
+
+[[package]]
+name = "odoo-addon-account-cutoff-start-end-dates"
+version = "18.0.1.1.0.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "odoo" },
+    { name = "odoo-addon-account-cutoff-base" },
+    { name = "odoo-addon-account-invoice-start-end-dates" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/48/c3/16e2f1b02c3d8b586917a7bd136bbceb81ca95c90faa04bce5cbf909dba8/odoo_addon_account_cutoff_start_end_dates-18.0.1.1.0.6-py3-none-any.whl", hash = "sha256:3d279eb4593b9ebbd523fffee9f0a285d9c3eebc78fc2e4887275e1a22cae5fd", size = 239903, upload-time = "2026-11-20T02:32:55.592Z" },
 ]
 
 [[package]]
